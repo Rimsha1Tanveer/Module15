@@ -1,0 +1,11 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding-top: 50px;
+  }
+  
+  #number {
+    font-size: 40px;
+    margin: 20px;
+  }
+  
